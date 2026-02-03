@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 80%;
+    max-width: 1000px;
+    margin: auto;
+    background-color: rgb(244,244,244);
+}
+legend{
+    background-color: rgb(145,200,45);
+    color: white;
+    border: 1px solid black;
+}
+span{
+    color:red;
+}
+fieldset{
+    background-color: rgb(232,242,246);
+}
+.reg{
+
+}
+.regi{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+#kuld{
+    background-color:rgb(145,200,45);
+    color: white;
+    border: 1px solid black;
+}
